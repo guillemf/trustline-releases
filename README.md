@@ -12,20 +12,20 @@ It is free, for macOS, Windows, and Linux.
 **This repository distributes the installers only — it holds no source code.**
 The application is proprietary; see [Licence](#licence) below. The product page,
 with the full description and the download buttons, is at
-[engineeringprotocolstack.com/tools/trustline](https://engineeringprotocolstack.com/tools/trustline/)
-([en español](https://engineeringprotocolstack.com/es/tools/trustline/)).
+[tline.tools/trustline](https://tline.tools/trustline/)
+([en español](https://tline.tools/es/trustline/)).
 
 ## Download
 
-Current version: **1.7.0**. Every version, with its release notes, is listed
+Current version: **1.8.0**. Every version, with its release notes, is listed
 under [Releases](https://github.com/guillemf/trustline-releases/releases).
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| macOS | [Trustline_1.7.0_universal.dmg](https://github.com/guillemf/trustline-releases/releases/download/v1.7.0/Trustline_1.7.0_universal.dmg) · 20.0 MB | Universal — Intel and Apple silicon |
-| Windows | [Trustline_1.7.0_x64-setup.exe](https://github.com/guillemf/trustline-releases/releases/download/v1.7.0/Trustline_1.7.0_x64-setup.exe) · 7.0 MB | Windows 10 or later · 64-bit |
-| Linux | [Trustline_1.7.0_amd64.AppImage](https://github.com/guillemf/trustline-releases/releases/download/v1.7.0/Trustline_1.7.0_amd64.AppImage) · 89.4 MB | x86_64 · Ubuntu 22.04 or newer and equivalents |
-| Linux · Debian | [Trustline_1.7.0_amd64.deb](https://github.com/guillemf/trustline-releases/releases/download/v1.7.0/Trustline_1.7.0_amd64.deb) · 11.9 MB | Debian 12+, Ubuntu 22.04+, and derivatives |
+| macOS | [Trustline_1.8.0_universal.dmg](https://github.com/guillemf/trustline-releases/releases/download/v1.8.0/Trustline_1.8.0_universal.dmg) · 19.4 MB | Universal — Intel and Apple silicon |
+| Windows | [Trustline_1.8.0_x64-setup.exe](https://github.com/guillemf/trustline-releases/releases/download/v1.8.0/Trustline_1.8.0_x64-setup.exe) · 7.0 MB | Windows 10 or later · 64-bit |
+| Linux | [Trustline_1.8.0_amd64.AppImage](https://github.com/guillemf/trustline-releases/releases/download/v1.8.0/Trustline_1.8.0_amd64.AppImage) · 89.4 MB | x86_64 · Ubuntu 22.04 or newer and equivalents |
+| Linux · Debian | [Trustline_1.8.0_amd64.deb](https://github.com/guillemf/trustline-releases/releases/download/v1.8.0/Trustline_1.8.0_amd64.deb) · 11.9 MB | Debian 12+, Ubuntu 22.04+, and derivatives |
 
 Prefer the `.deb` on any Debian-derived distribution. The AppImage is nearly
 eight times larger for the same application because it carries its own copy of the
@@ -54,7 +54,7 @@ wrong with it.
 
 - **Windows** — choose *More info*, then *Run anyway*.
 - **Linux** — no warning, but an AppImage has to be made executable before it
-  will run: `chmod +x Trustline_1.7.0_amd64.AppImage`.
+  will run: `chmod +x Trustline_1.8.0_amd64.AppImage`.
 
 Windows code signing is planned for a later release.
 
@@ -107,8 +107,8 @@ download the installer. Neither download sends anything about you or your
 notes; GitHub counts them, and the author sees only a daily total. You can
 check by hand instead, or turn the check off. If you turn on GitHub backups, an
 encrypted copy of your data goes to the private repository you choose;
-otherwise nothing is synced. Nothing is analysed, and there is no telemetry of
-any kind.
+otherwise nothing is synced. The app does not record how you use it, and does
+not send that to anyone.
 
 ## Licence
 
@@ -125,6 +125,6 @@ Copyright © 2026 Guillem Fernandez. All rights reserved.
 
 ## Links
 
-- [Trustline product page](https://engineeringprotocolstack.com/tools/trustline/)
+- [Trustline product page](https://tline.tools/trustline/)
 - [*The Engineering Protocol Stack*, the book](https://engineeringprotocolstack.com/book/)
 - [Report a problem](https://github.com/guillemf/trustline-releases/issues)
